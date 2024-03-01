@@ -1,5 +1,7 @@
 Commands:
 
+[] = optional
+<> = required
 
 **/resoucepack**
 Updates you resourcepacks to the latest version
@@ -16,5 +18,5 @@ Removes all resourcepacks from the player (Or yourself if no arguments are given
 **/resourcepack add [resoucepack]** (simple_resoucepack.addself)
 Adds a resourcepack to your client
 
-**/resourcepack forceadd [resoucepack] <player>** (simple_resoucepack.addother)
+**/resoucepack forceadd [resoucepack] [player]** (simple_resoucepack.addother)
 Adds a resourcepack to your client
