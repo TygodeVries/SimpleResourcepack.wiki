@@ -12,3 +12,9 @@ Forces a player to update their resoucepack
 
 **/resoucepack removeall [player]** (simple_resoucepack.removeall)
 Removes all resourcepacks from the player (Or yourself if no arguments are given)
+
+**/resourcepack add [resoucepack]** (simple_resoucepack.addself)
+Adds a resourcepack to your client
+
+**/resourcepack forceadd [resoucepack] <player>** (simple_resoucepack.addother)
+Adds a resourcepack to your client
