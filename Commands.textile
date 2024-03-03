@@ -3,23 +3,24 @@ Commands:
 [] = optional
 <> = required
 
-**/resoucepack**
-Updates you resourcepacks to the latest version
+# /resoucepack
+See '/resoucepack update'
 
-**/resoucepack list** (simple_resoucepack.list)
+# /resoucepack update [player]
+Updates your resoucepack if no arguments are given
+To updates someone else's resoucepack you require the 'simpleresoucepack.update.other' permission.
+
+# /resoucepack add <resourcepack> [player]
+Add a resoucepack to your active resoucepack. You need the 'simpleresoucepack.add.self' permission
+To updates someone else's preferences you require the 'simpleresoucepack.add.other' permission.
+
+# /resoucepack remove <resourcepack> [player]
+Removes a resoucepack to your active resoucepack. You need the 'simpleresoucepack.remove.self' permission
+To updates someone else's preferences you require the 'simpleresoucepack.remove.other' permission.
+
+# /resoucepack load
+Loads a resoucepack from the files. You need to have the 'simpleresoucepack.load' permission.
+
+# /resoucepack list
+Permission: simple_resoucepack.list
 See what resoucepacks you have active or are avalible
-
-**/resoucepack load** (simple_resoucepack.load)
-Reloads the resoucepacks from the files so new changes can be seen
-
-**/resoucepack forceupdate <player>** (simple_resoucepack.force)
-Forces a player to update their resoucepack
-
-**/resoucepack removeall [player]** (simple_resoucepack.removeall)
-Removes all resourcepacks from the player (Or yourself if no arguments are given)
-
-**/resourcepack add [resoucepack]** (simple_resoucepack.addself)
-Adds a resourcepack to your client
-
-**/resoucepack forceadd [resoucepack] [player]** (simple_resoucepack.addother)
-Adds a resourcepack to your client
