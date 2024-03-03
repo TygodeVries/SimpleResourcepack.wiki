@@ -10,11 +10,11 @@ See '/resoucepack update'
 Updates your resoucepack if no arguments are given.
 To updates someone else's resoucepack you require the 'simpleresoucepack.update.other' permission.
 
-# /resoucepack add <resourcepack> [player]
+# /resoucepack enable <resourcepack> [player]
 Add a resoucepack to your active resoucepack. You need the 'simpleresoucepack.add.self' permission.
 To updates someone else's preferences you require the 'simpleresoucepack.add.other' permission.
 
-# /resoucepack remove <resourcepack> [player]
+# /resoucepack disable <resourcepack> [player]
 Removes a resoucepack to your active resoucepack. You need the 'simpleresoucepack.remove.self' permission
 To updates someone else's preferences you require the 'simpleresoucepack.remove.other' permission.
 
