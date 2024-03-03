@@ -7,11 +7,11 @@ Commands:
 See '/resoucepack update'
 
 # /resoucepack update [player]
-Updates your resoucepack if no arguments are given
+Updates your resoucepack if no arguments are given.
 To updates someone else's resoucepack you require the 'simpleresoucepack.update.other' permission.
 
 # /resoucepack add <resourcepack> [player]
-Add a resoucepack to your active resoucepack. You need the 'simpleresoucepack.add.self' permission
+Add a resoucepack to your active resoucepack. You need the 'simpleresoucepack.add.self' permission.
 To updates someone else's preferences you require the 'simpleresoucepack.add.other' permission.
 
 # /resoucepack remove <resourcepack> [player]
@@ -23,4 +23,4 @@ Loads a resoucepack from the files. You need to have the 'simpleresoucepack.load
 
 # /resoucepack list
 Permission: simple_resoucepack.list
-See what resoucepacks you have active or are avalible
+See what resoucepacks you have active or are avalible.
