@@ -10,7 +10,7 @@ See '/resoucepack update'
 Updates your resoucepack if no arguments are given.
 To updates someone else's resoucepack you require the 'simpleresoucepack.update.other' permission.
 
-# /resoucepack enable <resourcepack> [player]
+# /resoucepack enable <resourcepack> [player / all]
 Add a resoucepack to your active resoucepack. You need the 'simpleresoucepack.enable.self' permission.
 To updates someone else's preferences you require the 'simpleresoucepack.enable.other' permission.
 
