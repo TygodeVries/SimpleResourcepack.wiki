@@ -11,12 +11,12 @@
 
 8. Start your server
 
-# How to setup your first resoucepack?
-1. Add your resoucepack to the 'resoucepacks' folder. 
-2. Run '/resoucepack load' ingame
+# How to setup your first resourcepack?
+1. Add your resourcepack to the 'resourcepacks' folder. 
+2. Run '/resourcepack load' ingame
 
-# Setup default resoucepacks
-(Default packs force players to use the resoucepack)
+# Setup default resourcepacks
+(Default packs force players to use the resourcepack)
 1. Stop your server
-2. Add the name of the resoucepack in the 'default' list inside your config.yml
+2. Add the name of the resourcepack in the 'default' list inside your config.yml
 3. Start your server
