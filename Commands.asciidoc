@@ -3,24 +3,24 @@ Commands:
 [] = optional
 <> = required
 
-# /resoucepack
-See '/resoucepack update'
+# /resourcepack
+See '/resourcepack update'
 
-# /resoucepack update [player]
-Updates your resoucepack if no arguments are given.
-To updates someone else's resoucepack you require the 'simpleresoucepack.update.other' permission.
+# /resourcepack update [player]
+Updates your resourcepack if no arguments are given.
+To updates someone else's resourcepack you require the 'simpleresourcepack.update.other' permission.
 
-# /resoucepack enable <resourcepack> [player / all]
-Add a resoucepack to your active resoucepack. You need the 'simpleresoucepack.enable.self' permission.
-To updates someone else's preferences you require the 'simpleresoucepack.enable.other' permission.
+# /resourcepack enable <resourcepack> [player / all]
+Add a resourcepack to your active resoucrepack. You need the 'simpleresourcepack.enable.self' permission.
+To updates someone else's preferences you require the 'simpleresourcepack.enable.other' permission.
 
-# /resoucepack disable <resourcepack> [player]
-Removes a resoucepack to your active resoucepack. You need the 'simpleresoucepack.disable.self' permission
-To updates someone else's preferences you require the 'simpleresoucepack.disable.other' permission.
+# /resourcepack disable <resourcepack> [player]
+Removes a resourcepack to your active resourcepack. You need the 'simpleresourcepack.disable.self' permission
+To updates someone else's preferences you require the 'simpleresourcepack.disable.other' permission.
 
-# /resoucepack load
-Loads a resoucepack from the files. You need to have the 'simpleresoucepack.load' permission.
+# /resourcepack load
+Loads a resourcepack from the files. You need to have the 'simpleresourcepack.load' permission.
 
-# /resoucepack list
-Permission: simple_resoucepack.list
-See what resoucepacks you have active or are avalible.
+# /resourcepack list
+Permission: simple_resourcepack.list
+See what resourcepacks you have active or are avalible.
