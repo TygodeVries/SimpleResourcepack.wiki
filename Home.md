@@ -1,1 +1,1 @@
-Welcome to the SimpleResoucepack wiki!
+This wiki is being reworked for the next version so some stuff might be inaccurate
