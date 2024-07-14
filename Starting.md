@@ -1,3 +1,5 @@
+Unofficial WIKI created by users can be found here: https://chatillon7.gitbook.io/srp-resource-pack-wiki-non-official/
+
 # How to setup the plugin
 1. Download the plugin from spigot [(Spigot Page)](https://www.spigotmc.org/resources/simple-resourcepack.113476/).
 2. Put the plugin in your plugins folder.
